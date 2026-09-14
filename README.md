@@ -143,7 +143,7 @@ Telegram: [@maksym_miller](https://t.me/maksym_miller)
 
 ------------------------------------------------------------------------
 
-<div align="center">
+<div style="text-align: center;">
 
 ### ☕ AlgorithmsDataStructuresJava2026
 
