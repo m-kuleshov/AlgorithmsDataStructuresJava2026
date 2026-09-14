@@ -82,6 +82,7 @@ cd AlgorithmsDataStructuresJava2026
 
 ``` bash
 cd 01_HelloWorld
+cd src
 ```
 
 ### 3. Запуск програми
