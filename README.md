@@ -135,7 +135,8 @@ java -version
 
 ## Автор
 
-**Maksym Kuleshov**
+**Maksym Kuleshov**  
+Odesa National University, F1 "Applied Mathematics", 2nd-year student
 
 GitHub: [@m-kuleshov](https://github.com/m-kuleshov)  
 Telegram: [@maksym_miller](https://t.me/maksym_miller)
