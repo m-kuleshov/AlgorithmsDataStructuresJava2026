@@ -9,6 +9,6 @@ public class HelloWorld {
    * @param args command line arguments
    */
   public static void main(String[] args) {
-    System.out.println("Hello World! My name is Maksym!");
+    System.out.println("Hello, World!");
   }
 }

@@ -1,6 +1,6 @@
 # ☕ AlgorithmsDataStructuresJava2026
 
-![Java](https://img.shields.io/badge/Java-17.0.20-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-21.0.12-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge)
 
@@ -37,7 +37,7 @@
 AlgorithmsDataStructuresJava2026/
 │
 ├── 01_HelloWorld/
-│   ├── Lab1.md               (умови завдань)
+│   ├── HelloWorld.md         (умови завдань)
 │   └── src/
 │       └── HelloWorld.java   (java файл з кодом виконаного завдання)
 ├── .gitignore
@@ -49,10 +49,10 @@ AlgorithmsDataStructuresJava2026/
 
 ## Лабораторні роботи
 
-| №  | Лабораторна робота           |   Статус   |
-|:--:|------------------------------|:----------:|
-| 01 | [Hello World](01_HelloWorld) |  Виконано  |
-| 02 | Лабораторна робота №2        | Очікується |
+| №  | Лабораторна робота             |   Статус   |
+|:--:|--------------------------------|:----------:|
+| 01 | [Hello, World!](01_HelloWorld) |  Виконано  |
+| 02 | Лабораторна робота №2          | Очікується |
 
 > Таблиця оновлюється в процесі виконання лабораторних робіт.
 
@@ -60,7 +60,7 @@ AlgorithmsDataStructuresJava2026/
 
 ## Використані технології
 
--   **Java 17.0.20**
+-   **Java 21.0.12**
 -   Java Standard Library
 -   Git
 -   GitHub
