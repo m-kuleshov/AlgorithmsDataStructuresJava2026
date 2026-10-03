@@ -103,7 +103,7 @@ java HelloWorld
 
 Для запуску лабораторних робіт необхідно мати:
 
--   **Java Development Kit (JDK) 17.0.20**
+-   **Java Development Kit (JDK) 21.0.12**
 -   Git - якщо репозиторій клонується через Git
 
 Перевірити версію Python можна командою:
