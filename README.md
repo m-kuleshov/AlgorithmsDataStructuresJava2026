@@ -55,6 +55,7 @@ AlgorithmsDataStructuresJava2026/
 | 02 | [Java ArrayList](ArrayLists) | Виконано |
 | 03 | [LinkedList tasks](LinkedList) | Виконано |
 | 04 | [HashMap tasks](HashMap) | Виконано |
+| 05 | [KeyboardInput tasks](KeyboardInput) | Виконано |
 
 > Таблиця оновлюється в процесі виконання лабораторних робіт.
 
