@@ -53,6 +53,8 @@ AlgorithmsDataStructuresJava2026/
 |:--:|------------------------------|:--------:|
 | 01 | [Hello, World!](HelloWorld)  | Виконано |
 | 02 | [Java ArrayList](ArrayLists) | Виконано |
+| 03 | [LinkedList tasks](LinkedList) | Виконано |
+| 04 | [HashMap tasks](HashMap) | Виконано |
 
 > Таблиця оновлюється в процесі виконання лабораторних робіт.
 
